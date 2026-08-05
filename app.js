@@ -36,7 +36,6 @@ btnDecrement.addEventListener('click', () => {
     updateCounterDisplay();
   }
 });
-
 btnReset.addEventListener('click', () => {
   count = 0;
   updateCounterDisplay();
