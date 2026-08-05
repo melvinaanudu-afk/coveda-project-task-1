@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kamsi Online Store</title>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">Kamsi Online Store</a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#counter">Counter</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+      <a href="#counter" class="cart-badge-link">
+        <div class="cart-badge">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="nav-cart-count">0</span>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <span class="hero-tag">NIGERIA'S EVERYDAY STORE</span>
+    <h1>Everything You Need,<br />Delivered Right to Your Door</h1>
+    <p>
+      Shop groceries, household items, electronics, fashion and more with ease.
+      Enjoy affordable prices, secure payments and reliable delivery from Kamsi Online Store.
+    </p>
+    <div class="hero-btn-group">
+      <a href="#register" class="btn btn-green">Register Now</a>
+      <a href="#products" class="btn btn-dark">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section id="features" class="section-container">
+    <div class="section-header">
+      <h2>Why Shop With Kamsi Online Store?</h2>
+      <p>We make online shopping easier, faster and more convenient by providing quality products, affordable prices and a seamless shopping experience.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-basket-shopping"></i></div>
+        <h3>Wide Range of Products</h3>
+        <p>Explore groceries, household items, electronics, beauty products and more.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-tag"></i></div>
+        <h3>Affordable Prices</h3>
+        <p>We offer competitive prices so you get best value for every naira you spend.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <h3>Fast Delivery</h3>
+        <p>Get your orders delivered swiftly to your doorstep anywhere in Nigeria.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <h3>Secure Payments</h3>
+        <p>Shop confidently with secure payment options and smooth checkout process.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-star"></i></div>
+        <h3>Quality Guaranteed</h3>
+        <p>Every product is vetted for quality so you always receive exactly what you ordered.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+        <h3>Customer Support</h3>
+        <p>Our friendly support team is available 24/7 to assist you with any questions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section id="products" class="section-container">
+    <div class="products-grid">
+
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?q=80&w=400&auto=format&fit=crop" alt="Rice" class="product-img" />
+        <div class="product-info">
+          <span class="product-cat">Grocery</span>
+          <h4 class="product-title">Premium Long Grain Rice 5kg</h4>
+          <p class="product-desc">Long grain parboiled rice. Expiry: 30 June 2026</p>
+          <div class="product-bottom">
+            <span class="product-price">₦22,000</span>
+            <button class="btn-add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bread" class="product-img" />
+        <div class="product-info">
+          <span class="product-cat">Breakfast</span>
+          <h4 class="product-title">Sliced Bread (Large)</h4>
+          <p class="product-desc">Fresh white sandwich bread. Expiry: 10 Aug 2026</p>
+          <div class="product-bottom">
+            <span class="product-price">₦1,600</span>
+            <button class="btn-add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1612336307429-8a898d10e223?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Fashion" class="product-img" />
+        <div class="product-info">
+          <span class="product-cat">Fashion</span>
+          <h4 class="product-title">Classic Female Gown</h4>
+          <p class="product-desc">Elegant stylish red long-sleeve dress. Sizes: S, M, L, XL</p>
+          <div class="product-bottom">
+            <span class="product-price">₦18,500</span>
+            <button class="btn-add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?q=80&w=400&auto=format&fit=crop" alt="Blender" class="product-img" />
+        <div class="product-info">
+          <span class="product-cat">Electronics</span>
+          <h4 class="product-title">High-Speed Kitchen Blender</h4>
+          <p class="product-desc">High-power blender for smoothies, juices & coffee grinding.</p>
+          <div class="product-bottom">
+            <span class="product-price">₦35,000</span>
+            <button class="btn-add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BASKET COUNTER SECTION -->
+  <section id="counter" class="section-container">
+    <div class="counter-section">
+      <div class="counter-icon"><i class="fa-solid fa-shopping-basket"></i></div>
+      <h3 class="counter-title">Basket Counter</h3>
+      <p class="counter-subtitle">Track how many items are in your basket</p>
+      
+      <div id="counter-value" class="counter-display">0</div>
+      <div id="counter-msg" class="counter-msg">Your basket is empty</div>
+      
+      <div class="counter-controls">
+        <button id="btn-decrement" class="btn-circle" disabled>-</button>
+        <button id="btn-reset" class="btn-reset"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+        <button id="btn-increment" class="btn-circle">+</button>
+      </div>
+
+      <!-- CHECKOUT BUTTON -->
+      <button id="btn-checkout" class="btn-checkout" disabled>
+        <i class="fa-solid fa-credit-card"></i> Proceed to Checkout
+      </button>
+      <div id="checkout-alert" class="checkout-alert">
+        <i class="fa-solid fa-circle-check"></i> Order placed successfully! Thank you for shopping.
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTRATION FORM SECTION  -->
+  <section id="register" class="form-wrapper">
+    <div class="form-card">
+      <div id="form-success" class="success-alert">
+        <i class="fa-solid fa-circle-check"></i> Account created successfully!
+      </div>
+
+      <h3>Create Account</h3>
+      <p>Join thousands of happy shoppers today.</p>
+
+      <form id="registration-form" novalidate>
+        <div class="form-group" id="group-fullname">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" placeholder="Enter full name" />
+          <span class="error-msg">Full name is required (at least 3 characters).</span>
+        </div>
+
+        <div class="form-group" id="group-email">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter email address" />
+          <span class="error-msg">Please enter a valid email address.</span>
+        </div>
+
+        <div class="form-group" id="group-phone">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="Enter phone number" />
+          <span class="error-msg">Enter a valid 11-digit phone number.</span>
+        </div>
+
+        <div class="form-group" id="group-password">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter password" />
+          <span class="error-msg">Password must be at least 6 characters.</span>
+        </div>
+
+        <button type="submit" class="btn-submit">Register</button>
+      </form>
+      
+      <p class="form-footer-text">
+        Already have an account? <a href="#">Sign In</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-info">
+    <h3>Get in Touch</h3>
+    <p>We are here to help you every step of the way.</p>
+    <div class="contact-details">
+      <span><i class="fa-solid fa-envelope icon-green"></i> fallback@kamsionlinestore.my</span>
+      <span><i class="fa-solid fa-phone icon-green"></i> +234 800 0000 111</span>
+      <span><i class="fa-solid fa-location-dot icon-green"></i> Lagos, Nigeria</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-title">Kamsi Online Store</div>
+    <div class="footer-subtitle">Fast, Affordable, & Reliable Shopping</div>
+    <div class="footer-socials">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    </div>
+    <div class="footer-copy">
+      © 2026 Kamsi Online Store. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
